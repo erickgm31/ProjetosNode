@@ -6,7 +6,8 @@ app.use(express.json());
 
 const path = require("path");
 
-// Serve o front-end (login, catálogo, imagens)
+// Esse comando serve para disponibilizar os arquivos do front-end 
+// para que o navegador consiga acessá-los através do servidor Node.js (Express).
 app.use(express.static(path.join(__dirname, "..", "Front_End")));
 
 // Abrir http://localhost:3000 leva direto ao login

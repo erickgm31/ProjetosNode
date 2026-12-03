@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta de CEP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Consulta de CEP</h1>
+    <p class="sub">Digite um CEP para buscar o endereço.</p>
+
+    <div class="busca">
+      <input type="text" id="cep" placeholder="Ex.: 58400-000" maxlength="9" inputmode="numeric" autocomplete="off">
+      <button id="btnConsultar">Consultar</button>
+    </div>
+
+    <p id="mensagem" class="mensagem" role="status" aria-live="polite"></p>
+
+    <dl id="resultado" class="resultado" hidden>
+      <div><dt>CEP</dt><dd id="r-cep"></dd></div>
+      <div><dt>Logradouro</dt><dd id="r-logradouro"></dd></div>
+      <div><dt>Bairro</dt><dd id="r-bairro"></dd></div>
+      <div><dt>Cidade</dt><dd id="r-cidade"></dd></div>
+      <div><dt>Estado</dt><dd id="r-estado"></dd></div>
+    </dl>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

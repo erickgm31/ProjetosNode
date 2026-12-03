@@ -1,0 +1,19 @@
+{
+  "name": "consulta-cep",
+  "version": "1.0.0",
+  "description": "API Express que consulta o ViaCEP e retorna apenas os dados relevantes",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
